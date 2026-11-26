@@ -57,7 +57,7 @@ O protótipo inicial do sistema foi desenvolvido com auxílio da ferramenta Lova
 <img width="739" height="1600" alt="5755e718-60e7-4f6a-913b-3793847440cf" src="https://github.com/user-attachments/assets/808a5502-1694-42db-9fb4-fbd2db88c72a" />
 
 
-Link do protótipo: https://lovable.dev/projects/c43378fd-b8b1-5c57-a16a-22d29204f10c?magic_link=mc_1cf7774c-0501-4f39-ab8c-8912eb5b1b5d
+Link do protótipo:[ https://lovable.dev/projects/c43378fd-b8b1-5c57-a16a-22d29204f10c?magic_link=mc_1cf7774c-0501-4f39-ab8c-8912eb5b1b5d](https://school-shuttle-circle.lovable.app/)
 
 ## Modelagem do Banco de Dados
 
